@@ -95,3 +95,14 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
 - Resultado do ping nos computadores da rede de classe C
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping8.png" alt="Teste de conexão com o comando ping" />
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping9.png" alt="Teste de conexão com o comando ping" />
+
+No modo simulação do Packet Tracer:
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador1.gif" alt="Teste de conexão com o modo simulação" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador2.gif" alt="Teste de conexão com o modo simulação" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador3.gif" alt="Teste de conexão com o modo simulação" />
+
+### Resultados e Conclusões
+
+Os testes de ping mostraram que a rede é robusta e eficiente, sem perda de dados. O tempo de resposta médio foi baixo, indicando uma comunicação rápida e estável entre os dispositivos.
+
+O desempenho consistente em todos os testes confirma que a topologia da rede foi configurada corretamente e que os endereços IP e as configurações de roteamento foram implementados corretamente.
