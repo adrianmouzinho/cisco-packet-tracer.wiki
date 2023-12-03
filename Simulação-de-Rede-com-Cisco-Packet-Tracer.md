@@ -106,3 +106,7 @@ No modo simulação do Packet Tracer: <br>
 Os testes de ping mostraram que a rede é robusta e eficiente, sem perda de dados. O tempo de resposta médio foi baixo, indicando uma comunicação rápida e estável entre os dispositivos.
 
 O desempenho consistente em todos os testes confirma que a topologia da rede foi configurada corretamente e que os endereços IP e as configurações de roteamento foram implementados corretamente.
+
+### Anexos
+
+[Arquivo do Projeto - Parte 1](https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/projeto-rede-parte1.pkt)
