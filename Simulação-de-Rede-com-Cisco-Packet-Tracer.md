@@ -45,4 +45,4 @@ d) Entre em modo simulação, realize os testes de Ping entre todos os computado
 - 1 Roteador com no mínimo três placas de rede para conexão Gigabit Ethernet (PT-ROUTER-NM-1CGE) e uma placa para conexão fibra óptica (PT-ROUTER-NM-1FFE).
 
 Todos os dispositivos na rede foram selecionados ou modificados para trabalharem no padrão Gigabit Ethernet, pois desejamos uma comunicação veloz.
-![Dispositivos](./assets/dispositivos.png)
+<img height="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos.png" alt="Dispositivos da rede" />
