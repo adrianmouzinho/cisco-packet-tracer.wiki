@@ -29,13 +29,13 @@ Notas importantes que devem ser tomadas:
 - Qual a configuração de rede que cada máquina deve possuir?
 
 Tome nota:
-a) A rede deverá ter endereços LAN das três classes: 
-- Rede 1: 10 computadores de classe A; 
-- Rede 2: 10 computadores de classe B; 
-- Rede 3: 5 computadores de classe C.
-b) Interligar as redes com 2 HUB's e 3 Switch's;
-c) Realizar os testes de Ping entre todos os computadores e descrever os resultados (Resposta ou Tempo Esgotado);
-d) Entre em modo simulação, realize os testes de Ping entre todos os computadores e descrever os resultados.
+1. A rede deverá ter endereços LAN das três classes: 
+  - Rede 1: 10 computadores de classe A; 
+  - Rede 2: 10 computadores de classe B; 
+  - Rede 3: 5 computadores de classe C.
+2. Interligar as redes com 2 HUB's e 3 Switch's;
+3. Realizar os testes de Ping entre todos os computadores e descrever os resultados (Resposta ou Tempo Esgotado);
+4. Entre em modo simulação, realize os testes de Ping entre todos os computadores e descrever os resultados.
 
 ### Requisitos da Rede
 
@@ -45,4 +45,5 @@ d) Entre em modo simulação, realize os testes de Ping entre todos os computado
 - 1 Roteador com no mínimo três placas de rede para conexão Gigabit Ethernet (PT-ROUTER-NM-1CGE) e uma placa para conexão fibra óptica (PT-ROUTER-NM-1FFE).
 
 Todos os dispositivos na rede foram selecionados ou modificados para trabalharem no padrão Gigabit Ethernet, pois desejamos uma comunicação veloz.
-<img height="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos.png" alt="Dispositivos da rede" />
+
+<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos.png" alt="Dispositivos da rede" />
