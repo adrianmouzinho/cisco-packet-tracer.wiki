@@ -1,11 +1,5 @@
-![Logo do IFMA](https://oimparcial.com.br/app/uploads/2017/08/ifms.jpg)
-| **Instituto Federal de Educação, Ciência e Tecnologia do Maranhão** |
-|---|
-| **Curso: Ciência da Computação** |
-| **Turma: BCC-VI** |
-| **Disciplina: Redes de Computadores I** |
-| **Professor: [Paulo Henrique S. Barbosa](https://github.com/agenteph)** |
-
+<div align="center" display="inline-block">
+<img height="200" src="https://noticiasconcursos.com.br/wp-content/uploads/2018/09/ifma.jpg" alt="Logo do IFMA" />
 <table>
     <tr><td>Instituto Federal de Educação, Ciência e Tecnologia do Maranhão</td></tr>
     <tr><td>Curso: Ciência da Computação</td></tr>
@@ -13,6 +7,7 @@
     <tr><td>Disciplina: Redes de Computadores I</td></tr>
     <tr><td>Professor: <a href="https://github.com/agenteph">Paulo Henrique S. Barbosa</a></td></tr>
 </table>
+</div>
 
 ## Introdução
 
