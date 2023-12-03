@@ -1,15 +1,16 @@
-| Instituto Federal de Educação, Ciência e Tecnologia do Maranhão |
-| Curso: Ciência da Computação |
-| Turma: BCC-VI |
-| Disciplina: Redes de Computadores I |
-| Professor: [Paulo Henrique S. Barbosa](https://github.com/agenteph) |
-
+![Logo do IFMA](https://oimparcial.com.br/app/uploads/2017/08/ifms.jpg)
 | **Instituto Federal de Educação, Ciência e Tecnologia do Maranhão** |
 |---|
 | **Curso: Ciência da Computação** |
 | **Turma: BCC-VI** |
 | **Disciplina: Redes de Computadores I** |
 | **Professor: [Paulo Henrique S. Barbosa](https://github.com/agenteph)** |
+
+<table>
+    <tr>Instituto Federal de Educação, Ciência e Tecnologia do Maranhão</tr>
+    <tr>Curso: Ciência da Computação</tr>
+    <tr>Turma: BCC-VI</tr>
+</table>
 
 ## Introdução
 
