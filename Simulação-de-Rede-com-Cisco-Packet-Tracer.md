@@ -96,8 +96,7 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping8.png" alt="Teste de conexão com o comando ping" />
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping9.png" alt="Teste de conexão com o comando ping" />
 
-No modo simulação do Packet Tracer:
-
+No modo simulação do Packet Tracer: <br>
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador1.gif" alt="Teste de conexão com o modo simulação" />
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador2.gif" alt="Teste de conexão com o modo simulação" />
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador3.gif" alt="Teste de conexão com o modo simulação" />
