@@ -110,3 +110,30 @@ O desempenho consistente em todos os testes confirma que a topologia da rede foi
 ### Anexos
 
 [Arquivo do Projeto - Parte 1](https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/projeto-rede-parte1.pkt)
+
+## Parte 2
+
+Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem filiais! E novamente o proprietário quer contar com você para ampliar a rede!!!
+
+A empresa agora conta com um novo prédio que agora é uma filial! E ele pediu para você que quer uma nova rede no segundo prédio com novamente 25 computadores.
+
+Ele confia no seu trabalho, e quer comunicação total entre os dois prédios! Ou seja, você deve colocar todas as duas redes comunicando uma com a outra. Ele é ambicioso e quer os dois prédios com internet! Compartilhando arquivos! E dois ambientes para reuniões com roteadores sem fio.
+
+Tome nota:
+
+- Mais 20 computadores, sendo 1 com serviço de endereços automáticos para esta nova rede, e mais 2 roteadores WiFi.
+- Dos 20 computadores, 15 são computadores e 5 são por Wifi (notebooks).
+- Dos 20 computadores, 15 com IP Classe A, e 5 com WiFi classe B.
+- Realizar os testes de Ping entre todos os novos computadores e descrever os resultados (Resposta ou Tempo Esgotado).
+- Entre em modo simulação, realize os testes de Ping entre todos os novos computadores e descrever os resultados.
+
+### Requisitos da Rede
+
+- 15 PCs Windows com uma placa de rede para conexão Gigabit Ethernet (PT-HOST-NM-1CGE).
+- 5 notebooks Windows com uma placa de rede sem fio (Wi-Fi).
+- 2 Switch com no mínimo 8 portas para conexão Gigabit Ethernet (PT-SWITCH-NM-1CGE).
+- 2 Access Point com uma porta para conexão Gigabit Ethernet (PT-REPEATER-NM-1CGE).
+- 1 Roteador com no mínimo quatro placas de rede para conexão Gigabit Ethernet (PT-ROUTER-NM-1CGE) e uma placa para conexão fibra óptica (PT-ROUTER-NM-1FFE).
+
+Observe novamente que todos os dispositivos na rede foram selecionados ou modificados para trabalharem no padrão Gigabit Ethernet.
+<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos-2.png" alt="Dispositivos da rede do novo prédio" />
