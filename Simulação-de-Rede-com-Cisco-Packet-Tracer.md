@@ -46,28 +46,28 @@ Tome nota:
 
 Todos os dispositivos na rede foram selecionados ou modificados para trabalharem no padrão Gigabit Ethernet, pois desejamos uma comunicação veloz.
 
-<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos.png" alt="Dispositivos da rede" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos.png" alt="Dispositivos da rede" />
 
 ### Configuração dos Dispositivos
 
 A topologia da rede foi baseada no modelo estrela em que os switches funcionaram como ponto centralizador de cada grupo de classe. Os equipamentos foram organizados e interligados via cabo direto.
 
-<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/topologia.png" alt="Topologia da rede" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/topologia.png" alt="Topologia da rede" />
 
 Os computadores na rede de classe A foram configurados para a rede 10.0.0.0/24, com os IPs de 10.0.0.2 a 10.0.0.11:
 
-<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-a.png" alt="Endereçamento da rede de classe A" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-a.png" alt="Endereçamento da rede de classe A" />
 
 Os computadores na rede de classe B foram configurados para a rede 172.16.0.0/24, com os IPs de 172.16.0.2 a 172.16.0.11:
 
-<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-b.png" alt="Endereçamento da rede de classe B" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-b.png" alt="Endereçamento da rede de classe B" />
 
-Os computadores na rede de classe C foram configurados para a rede 192.168.10.0/24, com os IPs de 192.168.10.2 a 192.168.10.11:
+Os computadores na rede de classe C foram configurados para a rede 192.168.10.0/24, com os IPs de 192.168.10.2 a 192.168.10.6:
 
-<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-c.png" alt="Endereçamento da rede de classe C" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-c.png" alt="Endereçamento da rede de classe C" />
 
 Para conectar as três redes foi utilizado um roteador, o qual vai funcionar como o gateway. Cada rede se conecta ao roteador em uma porta, de acordo com a seguinte configuração:
 
-<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-a.png" alt="Configuração do roteador para a rede de classe A" />
-<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-b.png" alt="Configuração do roteador para a rede de classe B" />
-<img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-c.png" alt="Configuração do roteador para a rede de classe C" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-a.png" alt="Configuração do roteador para a rede de classe A" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-b.png" alt="Configuração do roteador para a rede de classe B" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-c.png" alt="Configuração do roteador para a rede de classe C" />
