@@ -66,8 +66,13 @@ Os computadores na rede de classe C foram configurados para a rede 192.168.10.0/
 
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-c.png" alt="Endereçamento da rede de classe C" />
 
-Para conectar as três redes foi utilizado um roteador, o qual vai funcionar como o gateway. Cada rede se conecta ao roteador em uma porta, de acordo com a seguinte configuração:
+Para conectar as três redes foi utilizado um roteador, o qual vai funcionar como o gateway. Cada rede se conecta ao roteador em uma porta, de acordo com a seguinte configuração.
 
+- Configuração do roteador para a rede de classe A
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-a.png" alt="Configuração do roteador para a rede de classe A" />
+
+- Configuração do roteador para a rede de classe B
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-b.png" alt="Configuração do roteador para a rede de classe B" />
+
+- Configuração do roteador para a rede de classe C
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-c.png" alt="Configuração do roteador para a rede de classe C" />
