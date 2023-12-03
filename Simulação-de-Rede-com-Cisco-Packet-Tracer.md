@@ -7,9 +7,11 @@
 | **Professor: [Paulo Henrique S. Barbosa](https://github.com/agenteph)** |
 
 <table>
-    <tr>Instituto Federal de Educação, Ciência e Tecnologia do Maranhão</tr>
-    <tr>Curso: Ciência da Computação</tr>
-    <tr>Turma: BCC-VI</tr>
+    <tr><td>Instituto Federal de Educação, Ciência e Tecnologia do Maranhão</td></tr>
+    <tr><td>Curso: Ciência da Computação</td></tr>
+    <tr><td>Turma: BCC-VI</td></tr>
+    <tr><td>Disciplina: Redes de Computadores I</td></tr>
+    <tr><td>Professor: <a href="https://github.com/agenteph">Paulo Henrique S. Barbosa</a></td></tr>
 </table>
 
 ## Introdução
