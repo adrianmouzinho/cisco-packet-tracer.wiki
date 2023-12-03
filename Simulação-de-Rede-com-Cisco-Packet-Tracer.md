@@ -42,7 +42,7 @@ Tome nota:
 - 25 PCs Windows com uma placa de rede para conexão Gigabit Ethernet (PT-HOST-NM-1CGE).
 - 3 Switches com no mínimo 10 portas para conexão Gigabit Ethernet (PT-SWITCH-NM-1CGE).
 - 2 Hubs com no mínimo 4 portas para conexão Gigabit Ethernet (PT-REPEATER-NM-1CGE).
-- 1 Roteador com no mínimo três placas de rede para conexão Gigabit Ethernet (PT-ROUTER-NM-1CGE) e uma placa para conexão fibra óptica (PT-ROUTER-NM-1FFE).
+- 1 Roteador com no mínimo três placas de rede para conexão Gigabit Ethernet (PT-ROUTER-NM-1CGE) e uma placa para conexão fibra óptica (PT-ROUTER-NM-1FGE).
 
 Todos os dispositivos na rede foram selecionados ou modificados para trabalharem no padrão Gigabit Ethernet, pois desejamos uma comunicação veloz.
 
