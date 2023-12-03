@@ -76,3 +76,22 @@ Para conectar as três redes foi utilizado um roteador, o qual vai funcionar com
 
 - Configuração do roteador para a rede de classe C
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-c.png" alt="Configuração do roteador para a rede de classe C" />
+
+### Testes e Validação
+
+O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.0.0.2 para os computadores das redes de classe A, B e C. Os resultados desses teste são mostrados abaixo:
+
+- Resultado do ping nos computadores da rede de classe A
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping1.png" alt="Teste de conexão com o comando ping" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping2.png" alt="Teste de conexão com o comando ping" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping3.png" alt="Teste de conexão com o comando ping" />
+
+- Resultado do ping nos computadores da rede de classe B
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping4.png" alt="Teste de conexão com o comando ping" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping5.png" alt="Teste de conexão com o comando ping" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping6.png" alt="Teste de conexão com o comando ping" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping7.png" alt="Teste de conexão com o comando ping" />
+
+- Resultado do ping nos computadores da rede de classe C
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping8.png" alt="Teste de conexão com o comando ping" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping9.png" alt="Teste de conexão com o comando ping" />
