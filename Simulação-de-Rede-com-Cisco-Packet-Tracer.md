@@ -107,10 +107,6 @@ Os testes de ping mostraram que a rede é robusta e eficiente, sem perda de dado
 
 O desempenho consistente em todos os testes confirma que a topologia da rede foi configurada corretamente e que os endereços IP e as configurações de roteamento foram implementados corretamente.
 
-## Anexos
-
-[Arquivo do Projeto - Parte 1](https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/projeto-rede-parte1.pkt)
-
 # Parte 2
 
 Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem filiais! E novamente o proprietário quer contar com você para ampliar a rede!!!
