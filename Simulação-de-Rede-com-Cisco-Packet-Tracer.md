@@ -218,3 +218,12 @@ Assim como na primeira parte deste projeto o comando ping foi utilizado para tes
 #### No modo simulação do Packet Tracer:
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador1-2.gif" alt="Teste de conexão com o modo simulação" />
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador2-2.gif" alt="Teste de conexão com o modo simulação" />
+
+## Resultados e Conclusões
+
+Os testes mostraram que a configuração das duas redes está funcionando bem. Não houve perda de dados e o tempo de resposta foi sempre rápido. Isso significa que a configuração de roteamento e interconexão entre as redes foi feita corretamente. O único problema foi que eu não consegui fazer com que os notebooks do novo prédio se conectem com os demais hosts da rede.
+
+O fato de as redes diferentes estarem funcionando sem muitos problemas mostra que a simulação e configuração realizadas foram eficazes. Isso também foi uma experiência prática valiosa.
+
+O projeto final ficou assim:
+<img width="800" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/projeto-final.png" alt="Projeto final" />
