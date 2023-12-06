@@ -227,3 +227,8 @@ O fato de as redes diferentes estarem funcionando sem muitos problemas mostra qu
 
 O projeto final ficou assim:
 <img width="800" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/projeto-final.png" alt="Projeto final" />
+
+# Anexos
+
+[Arquivo do Projeto - Parte 1](https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/projeto-rede-parte1.pkt)<br>
+[Arquivo do Projeto - Parte 2](https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/projeto-rede-parte2.pkt)
