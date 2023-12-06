@@ -202,19 +202,19 @@ Para permitir a comunicação entre a matrix e a filial, é preciso adicionar as
 Assim como na primeira parte deste projeto o comando ping foi utilizado para testar a comunicação entre os computadores assim como o modo de simulação do próprio Packet Tracer. Foi utilizada a máquina 10.0.1.6 (PC D1 do Prédio 2) para testar a conexão com as máquinas na rede da filial e com uma máquina do prédio principal. Os resultados desses teste são mostrados abaixo:
 
 - Teste com os computadores do novo prédio
-<img width="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping1-2.png" alt="Teste de conexão com o comando ping" />
-<img width="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping2-2.png" alt="Teste de conexão com o comando ping" />
-<img width="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping3-2.png" alt="Teste de conexão com o comando ping" />
-<img width="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping4-2.png" alt="Teste de conexão com o comando ping" />
-<img width="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping5-2.png" alt="Teste de conexão com o comando ping" />
+<img width="500" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping1-2.png" alt="Teste de conexão com o comando ping" />
+<img width="500" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping2-2.png" alt="Teste de conexão com o comando ping" />
+<img width="500" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping3-2.png" alt="Teste de conexão com o comando ping" />
+<img width="500" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping4-2.png" alt="Teste de conexão com o comando ping" />
+<img width="500" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping5-2.png" alt="Teste de conexão com o comando ping" />
 
 - Teste com os notebooks do novo prédio
-<img width="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping6-2.png" alt="Teste de conexão com o comando ping" />
-<img width="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping7-2.png" alt="Teste de conexão com o comando ping" />
+<img width="500" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping6-2.png" alt="Teste de conexão com o comando ping" />
+<img width="500" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping7-2.png" alt="Teste de conexão com o comando ping" />
 
 - Teste com um host do prédio principal
-<img width="400" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping8-2.png" alt="Teste de conexão com o comando ping" />
+<img width="500" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/ping8-2.png" alt="Teste de conexão com o comando ping" />
 
-No modo simulação do Packet Tracer:
+#### No modo simulação do Packet Tracer:
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador1-2.gif" alt="Teste de conexão com o modo simulação" />
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador2-2.gif" alt="Teste de conexão com o modo simulação" />
