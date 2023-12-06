@@ -138,3 +138,61 @@ Tome nota:
 Observe novamente que todos os dispositivos na rede foram selecionados ou modificados para trabalharem no padrão Gigabit Ethernet.
 
 <img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos-2.png" alt="Dispositivos da rede do novo prédio" />
+
+### Configuração dos Dispositivos
+
+A topologia da rede foi modelada seguindo o padrão estrela, onde os switches e os wireless routers desempenharam o papel de pontos centralizadores para cada grupo de classes. Os PCs foram organizados e interligados via cabo direto enquanto os notebooks utilizaram o Wi-Fi, conforme decidido pelo proprietário da empresa EHNOIS.
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/topologia-2.png" alt="Topologia da rede do novo prédio" />
+
+Os computadores (PC) na rede de classe A foram configurados para a rede 10.0.1.0/24, com os IPs de 10.0.1.3 a 10.0.1.17:
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-a-2.png" alt="Endereçamento da rede de classe A do novo prédio" />
+
+Para os notebooks, de classe B, duas redes foram criadas: 172.16.1.0/24 para a sala de reunião 1 e a rede 172.17.1.0/24 para a sala de reunião 2. Veja um exemplo de configuração de IP em cada uma das redes:
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-b1-2.png" alt="Endereçamento da rede de classe B" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rede-classe-b2-2.png" alt="Endereçamento da rede de classe B" />
+
+A autenticação dos notebooks nessas redes deu-se pela configuração dos wireless routers, sendo um deles destinado para cada sala de reunião. Na sala 1, a configuração foi:
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/wireless-sala-1-2.png" alt="Configuração de wireless router" />
+
+Já na sala de reunião 2, temos:
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/wireless-sala-2-2.png" alt="Configuração de wireless router" />
+
+A fim de interconectar as três redes, foi usado um roteador, designado para operar como gateway. Cada rede se conecta a uma porta específica no roteador, seguindo a configuração a seguir:
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router1-2.png" alt="Configuração do roteador do novo prédio" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router2-2.png" alt="Configuração do roteador do novo prédio" />
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router3-2.png" alt="Configuração do roteador do novo prédio" />
+
+#### Conectando a filial à Internet e à Matrix
+
+A interligação da filial com o meio externo ocorreu através da configuração de IP entre ela e o provedor de internet. Portanto a placa de rede conectada ao provedor ficou assim:
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router4-2.png" alt="Configuração do roteador do novo prédio" />
+
+E na placa de rede do roteador do provedor conectada a filial:
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router-provedor1-2.png" alt="Configuração do roteador do novo prédio" />
+
+A interligação da matrix com o meio externo ocorreu através da configuração de IP entre ela e o provedor de internet. Portanto a placa de rede conectada ao provedor ficou assim:
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router5-2.png" alt="Configuração do roteador do novo prédio" />
+
+E na placa de rede do roteador do provedor conectada a matrix:
+
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router-provedor2-2.png" alt="Configuração do roteador do novo prédio" />
+
+Para permitir a comunicação entre a matrix e a filial, é preciso adicionar as rotas no roteador da matrix, da filial e do provedor.
+
+- Na matrix
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rotas1-2.png" alt="Configuração das rotas na matrix" />
+
+- Na filial
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rotas2-2.png" alt="Configuração das rotas no novo prédio" />
+
+- No provedor
+<img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/rotas3-2.png" alt="Configuração das rotas no provedor" />
