@@ -12,11 +12,11 @@
 </div>
 </div>
 
-## Introdução
+# Introdução
 
 Neste wiki, documentarei o projeto de simulação de rede realizado como parte da disciplina de Redes de Computadores I do curso de Ciência da Computação do Instituto Federal do Maranhão. O projeto, orientado pelo professor [Paulo Henrique](https://github.com/agenteph), tem como objetivo proporcionar uma experiência prática na configuração e gerenciamento de uma rede de computadores. Utilizando o software Cisco Packet Tracer, terei a oportunidade de aplicar os conceitos aprendidos na disciplina de Redes de Computadores I.
 
-## Parte 1
+# Parte 1
 
 Na Empresa EHNOS, o proprietário quer que todos os computadores da empresa estejam conectados em rede com internet. Diante de problema, contratou você que é o responsável por tecnologia para organizar e montar toda a rede! 
 
@@ -37,7 +37,7 @@ Tome nota:
 3. Realizar os testes de Ping entre todos os computadores e descrever os resultados (Resposta ou Tempo Esgotado);
 4. Entre em modo simulação, realize os testes de Ping entre todos os computadores e descrever os resultados.
 
-### Requisitos da Rede
+## Requisitos da Rede
 
 - 25 PCs Windows com uma placa de rede para conexão Gigabit Ethernet (PT-HOST-NM-1CGE).
 - 3 Switches com no mínimo 10 portas para conexão Gigabit Ethernet (PT-SWITCH-NM-1CGE).
@@ -48,7 +48,7 @@ Todos os dispositivos na rede foram selecionados ou modificados para trabalharem
 
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos.png" alt="Dispositivos da rede" />
 
-### Configuração dos Dispositivos
+## Configuração dos Dispositivos
 
 A topologia da rede foi baseada no modelo estrela em que os switches funcionaram como ponto centralizador de cada grupo de classe. Os equipamentos foram organizados e interligados via cabo direto.
 
@@ -77,7 +77,7 @@ Para conectar as três redes foi utilizado um roteador, o qual vai funcionar com
 - Configuração do roteador para a rede de classe C
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/gateway-classe-c.png" alt="Configuração do roteador para a rede de classe C" />
 
-### Testes e Validação
+## Testes e Validação
 
 O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.0.0.2 para os computadores das redes de classe A, B e C. Os resultados desses teste são mostrados abaixo:
 
@@ -101,17 +101,17 @@ No modo simulação do Packet Tracer: <br>
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador2.gif" alt="Teste de conexão com o modo simulação" />
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/simulador3.gif" alt="Teste de conexão com o modo simulação" />
 
-### Resultados e Conclusões
+## Resultados e Conclusões
 
 Os testes de ping mostraram que a rede é robusta e eficiente, sem perda de dados. O tempo de resposta médio foi baixo, indicando uma comunicação rápida e estável entre os dispositivos.
 
 O desempenho consistente em todos os testes confirma que a topologia da rede foi configurada corretamente e que os endereços IP e as configurações de roteamento foram implementados corretamente.
 
-### Anexos
+## Anexos
 
 [Arquivo do Projeto - Parte 1](https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/projeto-rede-parte1.pkt)
 
-## Parte 2
+# Parte 2
 
 Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem filiais! E novamente o proprietário quer contar com você para ampliar a rede!!!
 
@@ -127,7 +127,7 @@ Tome nota:
 - Realizar os testes de Ping entre todos os novos computadores e descrever os resultados (Resposta ou Tempo Esgotado).
 - Entre em modo simulação, realize os testes de Ping entre todos os novos computadores e descrever os resultados.
 
-### Requisitos da Rede
+## Requisitos da Rede
 
 - 15 PCs Windows com uma placa de rede para conexão Gigabit Ethernet (PT-HOST-NM-1CGE).
 - 5 notebooks Windows com uma placa de rede sem fio (Wi-Fi).
@@ -139,7 +139,7 @@ Observe novamente que todos os dispositivos na rede foram selecionados ou modifi
 
 <img height="300" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/dispositivos-2.png" alt="Dispositivos da rede do novo prédio" />
 
-### Configuração dos Dispositivos
+## Configuração dos Dispositivos
 
 A topologia da rede foi modelada seguindo o padrão estrela, onde os switches e os wireless routers desempenharam o papel de pontos centralizadores para cada grupo de classes. Os PCs foram organizados e interligados via cabo direto enquanto os notebooks utilizaram o Wi-Fi, conforme decidido pelo proprietário da empresa EHNOIS.
 
@@ -168,7 +168,7 @@ A fim de interconectar as três redes, foi usado um roteador, designado para ope
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router2-2.png" alt="Configuração do roteador do novo prédio" />
 <img width="600" src="https://github.com/adrianmouzinho/cisco-packet-tracer/blob/main/assets/router3-2.png" alt="Configuração do roteador do novo prédio" />
 
-#### Conectando a filial à Internet e à Matrix
+### Conectando a filial à Internet e à Matrix
 
 A interligação da filial com o meio externo ocorreu através da configuração de IP entre ela e o provedor de internet. Portanto a placa de rede conectada ao provedor ficou assim:
 
